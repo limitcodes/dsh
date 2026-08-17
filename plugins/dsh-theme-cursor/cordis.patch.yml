@@ -1,0 +1,6 @@
+# Cursor-plain theme pack: register this package as a browser plugin entry so
+# the client-modules scan picks up its `dsh.client` bundle. Applied after the
+# dsh-web-app layer (bundle order in dsh.profile.bundles).
+- insert:
+    - id: theme-cursor
+      name: '@limitcodes/dsh-theme-cursor'

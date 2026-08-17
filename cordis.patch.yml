@@ -1,0 +1,9 @@
+# Personal profile overrides, applied after the built-in bundles.
+
+# Replace the built-in web tools with the reviewed custom implementation.
+- id: tool-web
+  disabled: true
+
+- insert:
+    - id: tool-web-custom
+      name: '@limitcodes/dsh-tool-web-custom'

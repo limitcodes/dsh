@@ -1,0 +1,25 @@
+{
+  "name": "@limitcodes/dsh-theme-cursor",
+  "version": "0.1.0",
+  "description": "Cursor-inspired plain theme (Waku graphite palette) for the dsh web GUI: neutral surfaces, color reserved for meaning",
+  "type": "module",
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  },
+  "license": "MIT"
+}

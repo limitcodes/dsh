@@ -1,0 +1,13 @@
+# Installed dependencies
+node_modules/
+plugins/*/node_modules/
+
+# DSH-generated composition
+cordis.yml
+
+# Local files and secrets
+.DS_Store
+.env
+.env.*
+*.local
+pnpm-debug.log

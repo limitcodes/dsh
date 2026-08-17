@@ -1,0 +1,22 @@
+{
+  "name": "dsh-profile-personal",
+  "private": true,
+  "dependencies": {
+    "@limitcodes/dsh-open-in-ide": "link:plugins/dsh-open-in-ide",
+    "@limitcodes/dsh-theme-cursor": "link:plugins/dsh-theme-cursor",
+    "@limitcodes/dsh-tool-web-custom": "link:plugins/dsh-tool-web-custom",
+    "@tiny-fish/sdk": "0.4.1",
+    "dsh-openai-codex-auth": "github:yoke233/dsh-openai-codex-auth"
+  },
+  "dsh": {
+    "profile": {
+      "bundles": [
+        "@deepseek-ai/dsh-base",
+        "@deepseek-ai/dsh-web-app",
+        "@limitcodes/dsh-theme-cursor",
+        "@limitcodes/dsh-open-in-ide",
+        "dsh-openai-codex-auth"
+      ]
+    }
+  }
+}

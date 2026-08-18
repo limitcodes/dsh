@@ -16,8 +16,15 @@ The built-in `tool-web` row is disabled in `cordis.patch.yml` and replaced by
 
 ## Run
 
-From any workspace:
-
+# 1. Clone
+```bash
+git clone https://github.com/limitcodes/dsh ~/.dsh/profiles/personal
+```
+# 2. Install the profile and its plugins
+```bash
+dsh plugin --profile personal install
+```
+# 3. Boot the profile
 ```bash
 dsh --profile personal
 ```
